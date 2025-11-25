@@ -1,0 +1,421 @@
+/* Общие настройки */
+/* Общие настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+/* Навигационное меню */
+nav.navigation {
+    width: 100%;
+    background-color: #2c3e50;
+    border-bottom: 3px solid #3498db;
+}
+
+.nav-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-menu li {
+    margin-right: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #ecf0f1;
+    padding: 15px 20px;
+    display: block;
+    font-weight: 500;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-menu a:hover {
+    background-color: #3498db;
+    color: white;
+}
+
+/* Шапка сайта */
+header.site-header {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 30px 0;
+    border-bottom: 4px solid #5a67d8;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-content {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    margin-right: 30px;
+    border-radius: 10px;
+    border: 3px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    object-fit: cover;
+}
+
+.site-title {
+    color: white;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Основной контент */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Общие стили для секций */
+.links-section,
+.table-section,
+.form-section,
+.fragment-section {
+    margin-bottom: 40px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.links-section h2,
+.table-section h2,
+.form-section h2,
+.fragment-section h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+    font-size: 1.8em;
+}
+
+/* Стили для списка ссылок */
+.links-section ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.links-section li {
+    margin-bottom: 12px;
+    padding: 5px 0;
+}
+
+.links-section ol {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.links-section a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.links-section a:hover {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+.links-section img {
+    border-radius: 5px;
+    border: 2px solid #ddd;
+    margin: 5px 0;
+}
+
+/* Таблица с объединенными ячейками */
+.course-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.course-table th,
+.course-table td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: left;
+}
+
+.course-table thead tr {
+    background-color: #2c3e50;
+}
+
+.course-table th {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+/* Чередующиеся строки - четные */
+.course-table tbody tr:nth-child(even) {
+    background-color: #ecf0f1;
+}
+
+/* Чередующиеся строки - нечетные */
+.course-table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.course-table tbody tr:hover {
+    background-color: #d5e8f7;
+    transition: background-color 0.3s;
+}
+
+.course-table .merged-cell {
+    background-color: #e8f4f8;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Фрагмент страницы */
+#fragment {
+    background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+    border: 2px solid #fdcb6e;
+    border-radius: 8px;
+}
+
+#fragment h3 {
+    color: #d63031;
+    border-bottom-color: #d63031;
+}
+
+#fragment p {
+    color: #2d3436;
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+/* Стили формы */
+.form-section form {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 1em;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: border-color 0.3s;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+.form-group select[multiple] {
+    height: 120px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-group label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+}
+
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+/* Подвал */
+footer.site-footer {
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+    border-top: 4px solid #3498db;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+
+.site-footer p {
+    font-size: 16px;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+    font-weight: 500;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+    }
+    
+    .nav-menu li {
+        margin-right: 0;
+        margin-bottom: 0;
+        border-bottom: 1px solid #34495e;
+    }
+    
+    .nav-menu a {
+        padding: 12px 20px;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .logo {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .site-title {
+        font-size: 2em;
+    }
+    
+    main {
+        padding: 20px 15px;
+    }
+    
+    .links-section,
+    .table-section,
+    .form-section,
+    .fragment-section {
+        padding: 20px;
+    }
+    
+    .course-table {
+        font-size: 14px;
+    }
+    
+    .course-table th,
+    .course-table td {
+        padding: 10px 8px;
+    }
+    
+    .form-group input[type="text"],
+    .form-group input[type="tel"],
+    .form-group input[type="email"],
+    .form-group input[type="date"],
+    .form-group select,
+    .form-group textarea {
+        max-width: 100%;
+    }
+    
+    .radio-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Дополнительные улучшения */
+@media (max-width: 480px) {
+    .site-title {
+        font-size: 1.5em;
+    }
+    
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .links-section h2,
+    .table-section h2,
+    .form-section h2 {
+        font-size: 1.4em;
+    }
+}

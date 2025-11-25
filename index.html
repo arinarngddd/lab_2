@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 страница с гиперссылками и формой</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигационное меню -->
+
+
+    <!-- Шапка сайта -->
+    <header class="site-header">
+        <div class="header-content">
+            <img src="IMG_4231.JPG" alt="Логотип" class="logo">
+            <h1 class="site-title">Мой веб-сайт</h1>
+        </div>
+    </header>
+    <nav class="navigation">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="рецепт_луковый_угар.html">Рецепт</a></li>
+                <li><a href="ANEKDOT.html">Анекдот</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Основной контент -->
+    <main>
+        <!-- Список гиперссылок -->
+        <section class="links-section" id="links">
+            <h2>Маркированный список гиперссылок</h2>
+            <ul>
+                <li><a href="http://kubsu.ru/">1. Абсолютная гиперссылка на главную страницу сайта kubsu.ru</a></li>
+                <li><a href="https://kubsu.ru/">2. Абсолютная на главную kubsu.ru в протоколе https</a></li>
+                <li><a href="https://kubsu.ru/"><img src="image.jpg" alt="КубГУ" width="200"></a></li>
+                <li><a href="рецепт_луковый_угар.html">4. Сокращенная ссылка на внутреннюю страницу</a></li>
+                <li><a href="index.html">5. Сокращенная ссылка на главную страницу</a></li>
+                <li><a href="#fragment">6. Ссылка на фрагмент текущей страницы</a></li>
+                <li><a href="рецепт_луковый_угар.html?query=test&category=all&sort=date">7. Ссылка с тремя параметрами в URL</a></li>
+                <li><a href="uwi.html?id=123">8. Ссылка с параметром id в URL</a></li>
+                <li><a href="rejept.html">9. Относительная на страницу в текущем каталоге</a></li>
+                <li><a href="about/pesnyua.html">10. Относительная на страницу в каталоге about</a></li>
+                <li><a href="../rejept.html">11. Относительная на страницу в каталоге уровнем выше текущего</a></li>
+                <li><a href="../../рецепт_луковый_угар.html">12. Относительная на страницу в каталоге двумя уровнями выше</a></li>
+                <li>13. Это обычный текст с <a href="https://kubsu.ru/">контекстной ссылкой</a> внутри абзаца.</li>
+                <li><a href="https://ru.wikipedia.org/wiki/HTML#История">14. Ссылка на фрагмент страницы стороннего сайта</a></li>
+                <li>15. Ссылки из областей картинки:
+                    <br>
+                    <img src="im2.png" alt="Фигуры" usemap="#map1" width="200">
+                    <map name="map1">
+                        <area shape="rect" coords="20,20,90,90" href="uwi.html" alt="увы">
+                        <area shape="circle" coords="150,80,40" href="rejept.html" alt="рецепт">
+                        <area shape="poly" coords="90,85,180,165,30,180" href="ANEKDOT.html" alt="анекдот">
+                    </map>
+                </li>
+                <li><a href="">16. Ссылка с пустым href</a></li>
+                <li><a>17. Ссылка без href</a></li>
+                <li><a href="https://kubsu.ru/" rel="nofollow">18. Ссылка, по которой запрещен переход поисковикам</a></li>
+                <li><a href="https://kubsu.ru/" rel="noindex">19. Запрещенная для индексации поисковиками</a></li>
+                <li>20. Нумерованный список ссылок с title:
+                    <ol>
+                        <li><a href="https://kubsu.ru/" title="Официальный сайт КубГУ">КубГУ</a></li>
+                        <li><a href="https://kubsu.ru/ru/education" title="Образование в КубГУ">Образование</a></li>
+                        <li><a href="https://kubsu.ru/ru/science" title="Наука в КубГУ">Наука</a></li>
+                    </ol>
+                </li>
+                <li><a href="ftp://user:password@ftp.example.com/file.txt">21. Ссылка на файл на сервере FTP с авторизацией</a></li>
+            </ul>
+        </section>
+
+        <!-- Таблица -->
+        <section class="table-section" id="table">
+            <h2>Таблица разделов курса математического анализа</h2>
+            <table class="course-table">
+                <thead>
+                    <tr>
+                        <th>Раздел</th>
+                        <th>Тема</th>
+                        <th>Сложность</th>
+                        <th>Часы</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2" class="merged-cell">Пределы</td>
+                        <td>Предел функции</td>
+                        <td>Средняя</td>
+                        <td>8</td>
+                    </tr>
+                    <tr>
+                        <td>Непрерывность функций</td>
+                        <td>Средняя</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" class="merged-cell">Дифференциальное исчисление</td>
+                        <td>Высокая</td>
+                        <td>12</td>
+                    </tr>
+                    <tr>
+                        <td>Интегралы</td>
+                        <td>Неопределенный интеграл</td>
+                        <td>Высокая</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2" class="merged-cell">Ряды</td>
+                        <td>Числовые ряды</td>
+                        <td>Высокая</td>
+                        <td>8</td>
+                    </tr>
+                    <tr>
+                        <td>Степенные ряды</td>
+                        <td>Очень высокая</td>
+                        <td>10</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Фрагмент страницы -->
+        <div id="fragment" class="fragment-section">
+            <h3>Фрагмент страницы</h3>
+            <p>Это сайт с разными интересными шутками и приколами :)</p>
+        </div>
+
+        <!-- Форма -->
+        <section class="form-section" id="form">
+            <h2>Форма</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="fio">ФИО:</label>
+                    <input type="text" id="fio" name="fio" pattern="[А-Яа-яЁё\s]+" title="ФИО должно содержать только буквы" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Телефон должен содержать 10 цифр" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="birthdate">Дата рождения:</label>
+                    <input type="date" id="birthdate" name="birthdate" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Пол:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="male" required> Мужской</label>
+                        <label><input type="radio" name="gender" value="female" required> Женский</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="languages">Любимые языки программирования (можно выбрать несколько):</label>
+                    <select id="languages" name="languages[]" multiple required>
+                        <option value="Pascal">Pascal</option>
+                        <option value="C">C</option>
+                        <option value="C++">C++</option>
+                        <option value="JavaScript">JavaScript</option>
+                        <option value="PHP">PHP</option>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="Haskell">Haskell</option>
+                        <option value="Clojure">Clojure</option>
+                        <option value="Prolog">Prolog</option>
+                        <option value="Scala">Scala</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="biography">Биография:</label>
+                    <textarea id="biography" name="biography" rows="5" placeholder="Расскажите о себе..."></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" name="agreement" required> 
+                        С контрактом ознакомлен(а)
+                    </label>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit" class="submit-btn">Сохранить</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="site-footer">
+        <p>&copy; Сергеева Арина</p>
+    </footer>
+</body>
+</html>
